@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM and Events Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="panel">
+      <p class="eyebrow">JavaScript · Experiment 04</p>
+      <h1>DOM &amp; Events Lab</h1>
+      <p class="intro">Type, choose a color, and use the buttons. JavaScript reads and updates the page as you interact.</p>
+
+      <section class="demo-card">
+        <label for="name-input">Your name</label>
+        <input id="name-input" type="text" placeholder="Type your name" />
+        <p id="greeting">Hello, visitor!</p>
+      </section>
+
+      <section class="demo-card">
+        <label for="color-select">Choose a card color</label>
+        <select id="color-select">
+          <option value="#ffffff">White</option>
+          <option value="#e1f2e5">Soft green</option>
+          <option value="#fff0ce">Soft yellow</option>
+          <option value="#e5edff">Soft blue</option>
+        </select>
+        <div id="color-card">The change event updates this card.</div>
+      </section>
+
+      <section class="demo-card">
+        <h2>Click event</h2>
+        <p>Button clicks: <strong id="click-count">0</strong></p>
+        <button id="count-button" type="button">Count a click</button>
+        <button id="reset-button" class="quiet-button" type="button">Reset</button>
+      </section>
+
+      <section class="demo-card">
+        <h2>Submit event</h2>
+        <form id="message-form">
+          <label for="message-input">Short message</label>
+          <input id="message-input" type="text" placeholder="Write something" required />
+          <button type="submit">Show message</button>
+        </form>
+        <p id="message-output" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>

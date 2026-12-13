@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Event Loop Visualizer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header><p class="eyebrow">JavaScript · Experiment 05</p><h1>The Event Loop</h1><p>Step through a small example and watch synchronous code, microtasks, and timer tasks run in order.</p></header>
+      <div class="actions"><button id="start-button">Run example</button><button id="step-button" class="secondary" disabled>Next step</button><button id="reset-button" class="secondary">Reset</button><span id="status">Ready</span></div>
+      <section class="columns">
+        <article class="box"><h2>Call stack</h2><div id="call-stack" class="stack empty">Empty</div></article>
+        <article class="box"><h2>Microtask queue</h2><div id="microtask-queue" class="queue empty">Empty</div></article>
+        <article class="box"><h2>Task queue</h2><div id="task-queue" class="queue empty">Empty</div></article>
+      </section>
+      <section class="box output-box"><div class="output-heading"><h2>Console output</h2><span>Top to bottom</span></div><ol id="output"></ol></section>
+      <section class="box code-box"><h2>Example being simulated</h2><pre>console.log('A: start');
+setTimeout(() =&gt; console.log('D: timer'), 0);
+Promise.resolve().then(() =&gt; console.log('C: promise'));
+console.log('B: end');</pre></section>
+      <p class="note">The call stack runs to completion first. After that, JavaScript drains microtasks before taking the next timer task.</p>
+    </main>
+  </body>
+</html>

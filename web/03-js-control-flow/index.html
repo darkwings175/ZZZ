@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Control Flow Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header><p class="eyebrow">JavaScript · Experiment 03</p><h1>Control Flow Lab</h1><p>Change a value and run a small example to see how conditions and loops work.</p></header>
+      <section class="controls">
+        <label for="number">Try a number</label>
+        <input id="number" type="number" value="7" />
+        <button id="run-all">Run all examples</button>
+      </section>
+      <section class="cards">
+        <article><span class="tag">if / else</span><h2>Even or odd</h2><p>Checks the remainder after division by two.</p><output id="even-result">Result will appear here.</output></article>
+        <article><span class="tag">switch</span><h2>Number label</h2><p>Matches one value from several cases.</p><output id="switch-result">Result will appear here.</output></article>
+        <article><span class="tag">for loop</span><h2>Count to your number</h2><p>Adds every whole number from one to your value.</p><output id="for-result">Result will appear here.</output></article>
+        <article><span class="tag">while loop</span><h2>Countdown</h2><p>Repeats until the counter reaches zero.</p><output id="while-result">Result will appear here.</output></article>
+      </section>
+      <button class="secondary" id="clear">Clear results</button>
+    </main>
+  </body>
+</html>

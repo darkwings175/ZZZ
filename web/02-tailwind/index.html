@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fieldnotes — Find your outside</title>
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-[#f4f1e9] font-sans text-[#233c31]">
+    <header class="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+      <a class="flex items-center gap-3 text-lg font-bold tracking-tight" href="#top">
+        <span class="grid size-9 place-items-center rounded-full bg-[#315747] font-serif text-white">F</span>
+        fieldnotes
+      </a>
+      <nav class="flex items-center gap-7 text-sm">
+        <a class="hidden hover:text-[#81936c] sm:inline" href="#routes">Routes</a>
+        <a class="hidden hover:text-[#81936c] sm:inline" href="#story">Our story</a>
+        <a class="rounded-full border border-[#b8c2b8] px-4 py-2 hover:bg-white" href="#start">Find a trail</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-12 md:grid-cols-2 md:py-20">
+        <div>
+          <p class="mb-5 text-xs font-bold uppercase tracking-[.2em] text-[#81936c]">A little further, a little freer</p>
+          <h1 class="font-serif text-6xl leading-[.98] tracking-tight sm:text-8xl">Find your<br /><span class="italic text-[#82936f]">outside.</span></h1>
+          <p class="mt-6 max-w-md leading-7 text-[#68766c]">A thoughtful collection of trails for the days you need a little more sky.</p>
+          <a class="mt-7 inline-flex items-center gap-5 rounded bg-[#315747] px-5 py-4 text-sm font-semibold text-white transition hover:bg-[#203d30]" href="#routes">Explore the trail guide <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="relative flex min-h-[360px] items-end overflow-hidden rounded-t-[48%] rounded-b-lg bg-gradient-to-b from-[#e7cba6] via-[#d9d4b2] to-[#82977b] p-7 sm:min-h-[460px]">
+          <div class="absolute right-[18%] top-[15%] size-20 rounded-full bg-[#f7eed4]"></div>
+          <div class="absolute -bottom-6 -left-12 size-0 border-x-[190px] border-b-[240px] border-x-transparent border-b-[#668572]"></div>
+          <div class="absolute -bottom-10 -right-20 size-0 border-x-[230px] border-b-[300px] border-x-transparent border-b-[#3d6655]"></div>
+          <p class="relative rounded-sm bg-[#264b3c] px-3 py-2 text-[10px] font-semibold uppercase tracking-[.16em] text-white">Somewhere worth the walk</p>
+        </div>
+      </section>
+
+      <section id="story" class="border-y border-[#deded4] bg-[#f8f7f2]">
+        <div class="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-3">
+          <article><p class="text-xs text-[#81936c]">01 / Go at your pace</p><h2 class="mt-3 font-serif text-2xl">Time well spent</h2><p class="mt-2 text-sm leading-6 text-[#68766c]">Easy loops and all-day adventures, clearly marked.</p></article>
+          <article><p class="text-xs text-[#81936c]">02 / Know before you go</p><h2 class="mt-3 font-serif text-2xl">Good details</h2><p class="mt-2 text-sm leading-6 text-[#68766c]">Distance, elevation, and the best place to pause.</p></article>
+          <article><p class="text-xs text-[#81936c]">03 / Leave it better</p><h2 class="mt-3 font-serif text-2xl">Care for the wild</h2><p class="mt-2 text-sm leading-6 text-[#68766c]">Small choices help keep the trail open to everyone.</p></article>
+        </div>
+      </section>
+
+      <section id="routes" class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-[.8fr_1.2fr]">
+        <div><p class="text-xs font-bold uppercase tracking-[.2em] text-[#81936c]">The weekend edit</p><h2 class="mt-4 font-serif text-4xl leading-tight sm:text-5xl">A good day begins with a little curiosity.</h2></div>
+        <article class="rounded-lg border border-[#deded4] bg-[#fbfaf6] p-4">
+          <div class="flex min-h-52 items-end rounded bg-gradient-to-br from-[#d7c6a3] via-[#91a38c] to-[#3f6957] p-5"><span class="rounded-sm bg-[#264b3c] px-3 py-2 text-[10px] font-bold tracking-widest text-white">THE HIGH COUNTRY</span></div>
+          <div class="flex justify-between gap-4 px-2 pb-2 pt-5"><div><h3 class="font-serif text-2xl">Alpine Loop</h3><p class="mt-2 text-sm leading-6 text-[#68766c]">Wildflowers, open ridgelines, and a view worth earning.</p></div><span class="pt-1 text-sm text-[#81936c]">6.2 mi</span></div>
+        </article>
+      </section>
+
+      <section id="start" class="bg-[#315747] text-white">
+        <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-7 px-6 py-12 sm:flex-row sm:items-end">
+          <div><p class="text-xs font-bold uppercase tracking-[.2em] text-[#c7d1c3]">A note from outside</p><h2 class="mt-3 font-serif text-4xl leading-tight">Good trails.<br />Occasionally, email.</h2></div>
+          <p class="max-w-xs text-sm leading-6 text-[#d8e0d6]">One useful guide each month. No noise, just a nudge to get out there.</p>
+          <a class="rounded bg-[#f4f1e9] px-5 py-4 text-sm font-semibold text-[#315747]" href="mailto:hello@fieldnotes.example">Say hello ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer class="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-6 py-6 text-xs text-[#778078]"><span>fieldnotes</span><span>Take only memories. Leave only footprints.</span><span>© 2026 Fieldnotes</span></footer>
+  </body>
+</html>
